@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Speech Bubble in Primary Orange (#F97316) -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M38,24 C30.27,24 24,30.27 24,38 L24,56 C24,63.73 30.27,70 38,70 L42,70 L34,82 L50,70 L70,70 C77.73,70 84,63.73 84,56 L84,38 C84,30.27 77.73,24 70,24 Z" />
+
+    <!-- Graduation Cap Top Diamond (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 L72,41.5 L54,49 L36,41.5 Z" />
+
+    <!-- Graduation Cap Skullcap Base (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,45.5 L43,52 C43,55.5 65,55.5 65,52 L65,45.5 L54,50 Z" />
+
+    <!-- Graduation Cap Tassel Line & Drop (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,41.5 L70,52 C70,53 72,53 72,52 L72,41.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71,53.5 C71.83,53.5 72.5,52.83 72.5,52 C72.5,51.17 71.83,50.5 71,50.5 C70.17,50.5 69.5,51.17 69.5,52 C69.5,52.83 70.17,53.5 71,53.5 Z" />
+</vector>
